@@ -1,0 +1,6 @@
+com.example.calmafinal.test.app-androidTest-0 C:\Desktop\CalmaFinal Septiembre2026\app\build\generated\res\resValues\androidTest\debug
+com.example.calmafinal.test.app-updated_navigation_xml-1 C:\Desktop\CalmaFinal Septiembre2026\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.calmafinal.test.app-mergeDebugAndroidTestResources-2 C:\Desktop\CalmaFinal Septiembre2026\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.calmafinal.test.app-mergeDebugAndroidTestResources-3 C:\Desktop\CalmaFinal Septiembre2026\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.calmafinal.test.app-debugAndroidTest-4 C:\Desktop\CalmaFinal Septiembre2026\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+com.example.calmafinal.test.app-core-1.7.0-5 C:\Users\ferbr\.gradle\caches\8.13\transforms\945782614dabb606425b102a8eec5c9f\transformed\core-1.7.0\res

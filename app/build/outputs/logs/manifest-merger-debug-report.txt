@@ -1,0 +1,400 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:2:1-74:12
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:2:1-74:12
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:2:1-74:12
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:2:1-74:12
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\6dbb1925e59a958700d0583cd0538607\transformed\material-1.10.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ferbr\.gradle\caches\8.13\transforms\bb33eee64c5c89116e317a6eb64222b1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\0779e5c99b4e555e83ada5ea81909535\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\57cc89d12166ff57a976b366e2f9e2f5\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\1f967f9b859aa587ea4c72b3d0ee3be5\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\ferbr\.gradle\caches\8.13\transforms\ec3e58574f508c7635131a39b34dd7e3\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\a2b3a9874c632946550d0046e3f01344\transformed\activity-1.11.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\9177ec69aead2756035c9d352d5e583a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\160f673c17b73675f46a7f9246fd8e52\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\f953d8412e9cdbb8ad26775063d0cbd6\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5862b41cfc621010667111261ed86856\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\020b7c78d75864ad106480c6db9dc3fd\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\53593b607f9671ded057d2847252cc53\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\27809e856db61e71ad9285586bf4f4e5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\ce65c7cc88e833490eb6f727b23dac99\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\a712e123f1e4e342c03da0fac7fe8957\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\8a0d2a2586c58d1a8708c229e36e0e19\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\cf00f03b542a22ad5214537eab7fba42\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\2b0ca8cd060bb9d1ca12c33fdcd36f6b\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\79019e96c7f7155ed311efcff8c2444c\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\c0278508c7512e78e2fc01cbc49b227a\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\81b2781110d438b8285e4573d48651d1\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\298e4382d87b240a0995e5d8dfc17beb\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\c464b5d4bdf47c79e8376a29a8fead54\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\0589671d01c1889249c34386d3b31ef3\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\9c5b14d3c5dd628c6532f711f564e450\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\969292ada1cf255b2caef1135d1779b0\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\aa74f705db11be1312025c0c472d7398\transformed\core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\d3eaed3a84aacc39fec47c7dae72714f\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\4b1f3354fd5148a2ca08034cc0e62cae\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\307a50f595f57df19189d714678205fc\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\804d912cc338ecd286595fecd84c16b3\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\23628918cf0a4e681f8e0da506f25154\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5b09fac4ad27794520583825fd6f62f6\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\54ad7a768c93e65e1f1610f155082886\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\6b50788f6234dce54ffbba16f367abb5\transformed\sqlite-framework\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\2e7a5f85fca311c4fd632341a106a5cc\transformed\sqlite\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5fd72e74f2e957ff5e7974104b79bce3\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\c7b9ce6a0fc7bc0f07914a32ac3a7926\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:5:5-66
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:5:22-63
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:7:5-81
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:7:22-78
+application
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:9:5-72:19
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:9:5-72:19
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\6dbb1925e59a958700d0583cd0538607\transformed\material-1.10.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\6dbb1925e59a958700d0583cd0538607\transformed\material-1.10.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ferbr\.gradle\caches\8.13\transforms\bb33eee64c5c89116e317a6eb64222b1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ferbr\.gradle\caches\8.13\transforms\bb33eee64c5c89116e317a6eb64222b1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\54ad7a768c93e65e1f1610f155082886\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\54ad7a768c93e65e1f1610f155082886\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:14:9-41
+	android:fullBackupContent
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:12:9-54
+	android:roundIcon
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:15:9-54
+	android:icon
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:10:9-35
+	android:theme
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:17:9-48
+	android:dataExtractionRules
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:11:9-65
+activity#com.example.calmafinal.RegistroActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:19:9-21:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:21:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:20:13-45
+activity#com.example.calmafinal.RegistroDiarioActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:22:9-24:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:24:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:23:13-51
+activity#com.example.calmafinal.RespiracionActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:25:9-27:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:26:13-48
+activity#com.example.calmafinal.MusicaActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:28:9-30:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:29:13-43
+activity#com.example.calmafinal.homeActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:31:9-33:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:33:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:32:13-41
+activity#com.example.calmafinal.PreviewWhatsAppActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:34:9-36:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:36:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:35:13-52
+activity#com.example.calmafinal.RecuperarActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:37:9-39:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:39:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:38:13-46
+activity#com.example.calmafinal.EmergencyActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:42:9-44:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:44:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:43:13-46
+activity#com.example.calmafinal.ContactosEmergenciaActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:47:9-49:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:48:13-56
+activity#com.example.calmafinal.AppointmentActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:52:9-54:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:54:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:53:13-48
+activity#com.example.calmafinal.loginActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:56:9-63:20
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:58:13-36
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:57:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:59:13-62:29
+action#android.intent.action.MAIN
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:60:17-69
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:60:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:61:17-77
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:61:27-74
+activity#com.example.calmafinal.EvolucionActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:65:9-67:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:67:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:66:13-46
+activity#com.example.calmafinal.CitaConfirmadaActivity
+ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:69:9-71:40
+	android:exported
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:71:13-37
+	android:name
+		ADDED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:70:13-51
+uses-sdk
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\6dbb1925e59a958700d0583cd0538607\transformed\material-1.10.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\6dbb1925e59a958700d0583cd0538607\transformed\material-1.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ferbr\.gradle\caches\8.13\transforms\bb33eee64c5c89116e317a6eb64222b1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\ferbr\.gradle\caches\8.13\transforms\bb33eee64c5c89116e317a6eb64222b1\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\0779e5c99b4e555e83ada5ea81909535\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\0779e5c99b4e555e83ada5ea81909535\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\57cc89d12166ff57a976b366e2f9e2f5\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\57cc89d12166ff57a976b366e2f9e2f5\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\1f967f9b859aa587ea4c72b3d0ee3be5\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\1f967f9b859aa587ea4c72b3d0ee3be5\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\ferbr\.gradle\caches\8.13\transforms\ec3e58574f508c7635131a39b34dd7e3\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\ferbr\.gradle\caches\8.13\transforms\ec3e58574f508c7635131a39b34dd7e3\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\a2b3a9874c632946550d0046e3f01344\transformed\activity-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\a2b3a9874c632946550d0046e3f01344\transformed\activity-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\9177ec69aead2756035c9d352d5e583a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\9177ec69aead2756035c9d352d5e583a\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\160f673c17b73675f46a7f9246fd8e52\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\160f673c17b73675f46a7f9246fd8e52\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\f953d8412e9cdbb8ad26775063d0cbd6\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\f953d8412e9cdbb8ad26775063d0cbd6\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5862b41cfc621010667111261ed86856\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5862b41cfc621010667111261ed86856\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\020b7c78d75864ad106480c6db9dc3fd\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\020b7c78d75864ad106480c6db9dc3fd\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\53593b607f9671ded057d2847252cc53\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\53593b607f9671ded057d2847252cc53\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\27809e856db61e71ad9285586bf4f4e5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\27809e856db61e71ad9285586bf4f4e5\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\ce65c7cc88e833490eb6f727b23dac99\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\ce65c7cc88e833490eb6f727b23dac99\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\a712e123f1e4e342c03da0fac7fe8957\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\a712e123f1e4e342c03da0fac7fe8957\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\8a0d2a2586c58d1a8708c229e36e0e19\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\8a0d2a2586c58d1a8708c229e36e0e19\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\cf00f03b542a22ad5214537eab7fba42\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\cf00f03b542a22ad5214537eab7fba42\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\2b0ca8cd060bb9d1ca12c33fdcd36f6b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\2b0ca8cd060bb9d1ca12c33fdcd36f6b\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\79019e96c7f7155ed311efcff8c2444c\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\79019e96c7f7155ed311efcff8c2444c\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\c0278508c7512e78e2fc01cbc49b227a\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\c0278508c7512e78e2fc01cbc49b227a\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\81b2781110d438b8285e4573d48651d1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\81b2781110d438b8285e4573d48651d1\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\298e4382d87b240a0995e5d8dfc17beb\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\298e4382d87b240a0995e5d8dfc17beb\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\c464b5d4bdf47c79e8376a29a8fead54\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\c464b5d4bdf47c79e8376a29a8fead54\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\0589671d01c1889249c34386d3b31ef3\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\0589671d01c1889249c34386d3b31ef3\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\9c5b14d3c5dd628c6532f711f564e450\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\9c5b14d3c5dd628c6532f711f564e450\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\969292ada1cf255b2caef1135d1779b0\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\969292ada1cf255b2caef1135d1779b0\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\aa74f705db11be1312025c0c472d7398\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\aa74f705db11be1312025c0c472d7398\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\d3eaed3a84aacc39fec47c7dae72714f\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\d3eaed3a84aacc39fec47c7dae72714f\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\4b1f3354fd5148a2ca08034cc0e62cae\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\4b1f3354fd5148a2ca08034cc0e62cae\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\307a50f595f57df19189d714678205fc\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\307a50f595f57df19189d714678205fc\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\804d912cc338ecd286595fecd84c16b3\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\804d912cc338ecd286595fecd84c16b3\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\23628918cf0a4e681f8e0da506f25154\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\23628918cf0a4e681f8e0da506f25154\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5b09fac4ad27794520583825fd6f62f6\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5b09fac4ad27794520583825fd6f62f6\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\54ad7a768c93e65e1f1610f155082886\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\54ad7a768c93e65e1f1610f155082886\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\6b50788f6234dce54ffbba16f367abb5\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\6b50788f6234dce54ffbba16f367abb5\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\2e7a5f85fca311c4fd632341a106a5cc\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\2e7a5f85fca311c4fd632341a106a5cc\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5fd72e74f2e957ff5e7974104b79bce3\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\5fd72e74f2e957ff5e7974104b79bce3\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\c7b9ce6a0fc7bc0f07914a32ac3a7926\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\c7b9ce6a0fc7bc0f07914a32ac3a7926\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:25:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\ferbr\.gradle\caches\8.13\transforms\64a6a09b13316045812cfad4fc381fc8\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.example.calmafinal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.calmafinal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

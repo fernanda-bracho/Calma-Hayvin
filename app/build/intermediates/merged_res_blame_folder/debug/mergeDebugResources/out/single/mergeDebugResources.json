@@ -1,0 +1,174 @@
+[
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_home.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_preview_whatsapp.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_preview_whatsapp.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_registro.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_registro.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_segment_container.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_segment_container.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_musica.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_musica.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_convenio_banner.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_convenio_banner.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_emergency.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_emergency.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_cita_confirmada.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_cita_confirmada.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_card_calma.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_card_calma.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_respiracion.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_respiracion.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_contactos_emergencia.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_contactos_emergencia.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_ic_shield_check_calma.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/ic_shield_check_calma.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_appointment.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_appointment.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_evolucion.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_evolucion.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_scale_circle.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_scale_circle.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_btn_primary_calma.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_btn_primary_calma.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_registro_diario.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_registro_diario.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_circle_background.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_logo_badge.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_logo_badge.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_logo_calma.png.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/logo_calma.png"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_login.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_segment_item.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_segment_item.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_sos_pill.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_sos_pill.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_ic_leaf_calma.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/ic_leaf_calma.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_btn_outline_danger.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_btn_outline_danger.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.calmafinal.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/drawable_bg_sos_circle.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/drawable/bg_sos_circle.xml"
+    },
+    {
+        "merged": "com.example.calmafinal.app-debug-4:/layout_activity_recuperar.xml.flat",
+        "source": "com.example.calmafinal.app-main-6:/layout/activity_recuperar.xml"
+    }
+]

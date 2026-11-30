@@ -1,0 +1,226 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.calmafinal"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.VIBRATE" />
+11-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:5:5-66
+11-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:5:22-63
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:7:5-81
+13-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:7:22-78
+14
+15    <permission
+15-->[androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.calmafinal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.calmafinal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:9:5-72:19
+22        android:allowBackup="true"
+22-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.13.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\72d5323c28c1c370cf1ef320b50119ce\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+24        android:dataExtractionRules="@xml/data_extraction_rules"
+24-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:11:9-65
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:fullBackupContent="@xml/backup_rules"
+27-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:12:9-54
+28        android:icon="@mipmap/ic_launcher"
+28-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:13:9-43
+29        android:label="@string/app_name"
+29-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:14:9-41
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:15:9-54
+31        android:supportsRtl="true"
+31-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:16:9-35
+32        android:theme="@style/Theme.CalmaFinal" >
+32-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:17:9-48
+33        <activity
+33-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:19:9-21:40
+34            android:name="com.example.calmafinal.RegistroActivity"
+34-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:20:13-45
+35            android:exported="false" />
+35-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:21:13-37
+36        <activity
+36-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:22:9-24:40
+37            android:name="com.example.calmafinal.RegistroDiarioActivity"
+37-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:23:13-51
+38            android:exported="false" />
+38-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:24:13-37
+39        <activity
+39-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:25:9-27:40
+40            android:name="com.example.calmafinal.RespiracionActivity"
+40-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:26:13-48
+41            android:exported="false" />
+41-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:27:13-37
+42        <activity
+42-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:28:9-30:40
+43            android:name="com.example.calmafinal.MusicaActivity"
+43-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:29:13-43
+44            android:exported="false" />
+44-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:30:13-37
+45        <activity
+45-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:31:9-33:40
+46            android:name="com.example.calmafinal.homeActivity"
+46-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:32:13-41
+47            android:exported="false" />
+47-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:33:13-37
+48        <activity
+48-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:34:9-36:40
+49            android:name="com.example.calmafinal.PreviewWhatsAppActivity"
+49-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:35:13-52
+50            android:exported="false" />
+50-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:36:13-37
+51        <activity
+51-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:37:9-39:40
+52            android:name="com.example.calmafinal.RecuperarActivity"
+52-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:38:13-46
+53            android:exported="false" />
+53-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:39:13-37
+54
+55        <!-- 🚨 Actividad añadida para el Módulo de Emergencia SOS -->
+56        <activity
+56-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:42:9-44:40
+57            android:name="com.example.calmafinal.EmergencyActivity"
+57-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:43:13-46
+58            android:exported="false" />
+58-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:44:13-37
+59
+60        <!-- 📞 Actividad añadida para los Contactos de Emergencia -->
+61        <activity
+61-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:47:9-49:40
+62            android:name="com.example.calmafinal.ContactosEmergenciaActivity"
+62-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:48:13-56
+63            android:exported="false" />
+63-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:49:13-37
+64
+65        <!-- 📅 Actividad añadida para el Agendamiento de Citas -->
+66        <activity
+66-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:52:9-54:40
+67            android:name="com.example.calmafinal.AppointmentActivity"
+67-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:53:13-48
+68            android:exported="false" />
+68-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:54:13-37
+69        <activity
+69-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:56:9-63:20
+70            android:name="com.example.calmafinal.loginActivity"
+70-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:57:13-42
+71            android:exported="true" >
+71-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:58:13-36
+72            <intent-filter>
+72-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:59:13-62:29
+73                <action android:name="android.intent.action.MAIN" />
+73-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:60:17-69
+73-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:60:25-66
+74
+75                <category android:name="android.intent.category.LAUNCHER" />
+75-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:61:17-77
+75-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:61:27-74
+76            </intent-filter>
+77        </activity>
+78        <activity
+78-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:65:9-67:40
+79            android:name="com.example.calmafinal.EvolucionActivity"
+79-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:66:13-46
+80            android:exported="false" />
+80-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:67:13-37
+81        <activity
+81-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:69:9-71:40
+82            android:name="com.example.calmafinal.CitaConfirmadaActivity"
+82-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:70:13-51
+83            android:exported="false" />
+83-->C:\Desktop\CalmaFinal Septiembre2026\app\src\main\AndroidManifest.xml:71:13-37
+84
+85        <service
+85-->[androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+86            android:name="androidx.room.MultiInstanceInvalidationService"
+86-->[androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:25:13-74
+87            android:directBootAware="true"
+87-->[androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:26:13-43
+88            android:exported="false" />
+88-->[androidx.room:room-runtime-android:2.8.3] C:\Users\ferbr\.gradle\caches\8.13\transforms\591521f8e7973eb4578158ec0eb7ff06\transformed\room-runtime\AndroidManifest.xml:27:13-37
+89
+90        <provider
+90-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+91            android:name="androidx.startup.InitializationProvider"
+91-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+92            android:authorities="com.example.calmafinal.androidx-startup"
+92-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+93            android:exported="false" >
+93-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+94            <meta-data
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+96                android:value="androidx.startup" />
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\37a4e61d52b19287f502e52ca4add8f2\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+98-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+99                android:value="androidx.startup" />
+99-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ferbr\.gradle\caches\8.13\transforms\f3dc48bf5ce58f7d6532332fcd52d1fc\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+101                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+102                android:value="androidx.startup" />
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+103        </provider>
+104
+105        <receiver
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+106            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+107            android:directBootAware="false"
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+108            android:enabled="true"
+108-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+109            android:exported="true"
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+110            android:permission="android.permission.DUMP" >
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+112                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+113            </intent-filter>
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+115                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+116            </intent-filter>
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+118                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+118-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+119            </intent-filter>
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+121                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ferbr\.gradle\caches\8.13\transforms\f7898cd90d649ec5d6a26a3f9b86b8b5\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+122            </intent-filter>
+123        </receiver>
+124    </application>
+125
+126</manifest>
